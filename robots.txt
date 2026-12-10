@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://platoondataready.github.io/baldurs-gate-3-mod-manager/sitemap.xml

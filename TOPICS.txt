@@ -1,0 +1,16 @@
+baldurs-gate-3
+baldurs-gate-3-windows
+baldurs-gate-3-offline
+baldurs-gate-3-tool
+baldurs-gate-windows
+baldurs-gate-offline
+baldurs-gate-tool
+bg3
+mod-manager
+modding
+load-order
+baldurs-gate-3-save-editor
+baldurs-gate-3-config-editor
+baldurs-gate-3-profile-manager
+baldurs-gate-3-mod-manager
+baldurs-gate-3-mod-manager-windows
